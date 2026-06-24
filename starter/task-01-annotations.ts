@@ -17,23 +17,18 @@
  * - усі навмисні помилки знайдено й виправлено / all intentional errors are found and fixed
  */
 
-// TODO: додай явну анотацію типу / add an explicit type annotation
-export let testCaseTitle = "Login with valid credentials";
 
-// TODO: додай явну анотацію типу / add an explicit type annotation
-export let retryCount = 3;
+export let testCaseTitle: string = "Login with valid credentials";
 
-// TODO: додай явну анотацію типу / add an explicit type annotation
-export let isAutomated = true;
+export let retryCount: number = 3;
 
-// Навмисна помилка / Intentional error:
-export let timeoutMs: number = "5000";
+export let isAutomated: boolean = true;
 
-// Навмисна помилка / Intentional error:
-export let browserName: string = 404;
+export let timeoutMs: number = 5000;
 
-// Навмисна помилка / Intentional error:
-export let isSkipped: boolean = "false";
+export let browserName: string = "chromium";
+
+export let isSkipped: boolean = false;
 
 export const tags = ["smoke", "regression"];
 export const maxUsers = 50;
